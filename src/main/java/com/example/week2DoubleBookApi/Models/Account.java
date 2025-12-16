@@ -1,5 +1,7 @@
 package com.example.week2DoubleBookApi.Models;
 
+import com.example.week2DoubleBookApi.enums.AccountStatus;
+import com.example.week2DoubleBookApi.enums.AccountType;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;

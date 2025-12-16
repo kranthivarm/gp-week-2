@@ -1,9 +1,11 @@
 package com.example.week2DoubleBookApi.Models;
 
+import com.example.week2DoubleBookApi.enums.TransactionType;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;
-import org.springframework.transaction.TransactionStatus;
+import com.example.week2DoubleBookApi.enums.TransactionStatus;
+
 
 import java.time.Instant;
 import java.util.UUID;
